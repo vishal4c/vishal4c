@@ -57,10 +57,10 @@ I am a Senior Software Engineer and Tech Lead at Amazon Last Mile Maps in Bellev
 
 | When | Venue | Title |
 | --- | --- | --- |
-| Nov 2, 2026 | FOSS4G North America 2026, Sacramento | Workshop: [Routes to Safety: A Wildfire Evacuation Map from Open Data](https://talks.osgeo.org/foss4g-na-2026/talk/NYKALL/). [Workshop GitHub repo](https://github.com/vishal4c/routes-to-safety-workshop) |
-| Nov 3, 2026 | UMFM 2026, the 2nd ACM SIGSPATIAL International Workshop on Urban Mobility Foundation Models, Riverside | Invited industry talk: Agentic Map Data Maintenance, with Shaishav Maisuria and Li Xu. [Workshop program](https://sigspatial2026.sigspatial.org/workshops.html) |
-| Nov 4, 2026 | FOSS4G North America 2026, Sacramento | Session details: [Accelerated Multi-Source Vector-Tile Generation with Open-source Frameworks](https://talks.osgeo.org/foss4g-na-2026/talk/USHLU9/) |
 | Nov 2026 | ACM SIGSPATIAL 2026, Riverside | Demonstration session: [MapScout: An Agentic Harness for Map Editing and Geospatial Data Labeling](https://sigspatial2026.sigspatial.org/demo-accepted/), Best Demo Paper Award |
+| Nov 4, 2026 | FOSS4G North America 2026, Sacramento | Session details: [Accelerated Multi-Source Vector-Tile Generation with Open-source Frameworks](https://talks.osgeo.org/foss4g-na-2026/talk/USHLU9/) |
+| Nov 3, 2026 | UMFM 2026, the 2nd ACM SIGSPATIAL International Workshop on Urban Mobility Foundation Models, Riverside | Invited industry talk: Agentic Map Data Maintenance, with Shaishav Maisuria and Li Xu. [Workshop schedule](https://rsvp.withgoogle.com/events/sigspatial-2026-umfm-workshop) |
+| Nov 2, 2026 | FOSS4G North America 2026, Sacramento | Workshop: [Routes to Safety: A Wildfire Evacuation Map from Open Data](https://talks.osgeo.org/foss4g-na-2026/talk/NYKALL/). [Workshop GitHub repo](https://github.com/vishal4c/routes-to-safety-workshop) |
 | Jun 12, 2026 | State of the Map US 2026, Madison | [How Amazon Generates Map Tiles for Last-Mile Delivery Using OSM-Derived Datasets and Planetiler](https://openstreetmap.us/events/state-of-the-map-us/2026/how-amazon-generates-map-tiles/) ([video](https://www.youtube.com/watch?v=N96IdetD6CE)) |
 | Oct 2022 | ACM SIGSPATIAL IWCTS 2022, Seattle | [Deep Classification of Frequently-Changing Activities from GPS Trajectories](https://dl.acm.org/action/showFmPdf?doi=10.1145%2F3557991) |
 
